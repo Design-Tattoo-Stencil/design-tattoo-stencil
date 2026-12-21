@@ -1,0 +1,15 @@
+{
+  "name": "design-tattoo-stencil",
+  "version": "1.0.0",
+  "description": "Plan overlapping print tiles for tattoo stencils on A4, Letter or custom paper.",
+  "homepage": "https://designtattoostencil.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Design-Tattoo-Stencil/design-tattoo-stencil.git",
+    "directory": "packages/design-tattoo-stencil"
+  },
+  "keywords": ["tattoo", "stencil", "print", "tiling"],
+  "main": "index.js",
+  "files": ["index.js"],
+  "scripts": {"test": "node --test test.js"}
+}
