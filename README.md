@@ -36,6 +36,20 @@ Large designs can extend past the printable area of one sheet. Set the intended 
 
 Each tile has a row and column marker. Adjacent sheets share a 10 mm overlap and include alignment marks. Lay the sheets out in order, then use the repeated parts of the outline in the overlap to line up each seam. Measure the assembled proof across its full width and height. Checking the combined size helps catch scaling errors that can be difficult to see while looking at individual sheets.
 
+### Calculate the print layout in JavaScript
+
+Use [design-tattoo-stencil on npm](https://www.npmjs.com/package/design-tattoo-stencil) to calculate crop rectangles for each sheet. The package uses millimetres and defaults to A4 paper with 10 mm margins and 10 mm of overlap. It calculates the layout only. Use the web editor for a printable preview.
+
+```bash
+npm install design-tattoo-stencil
+```
+
+```js
+const { planStencil } = require('design-tattoo-stencil')
+const { rows, columns, tiles } = planStencil(350, 350)
+console.log(rows, columns, tiles.length) // 2 2 4
+```
+
 ## Accounts and image handling
 
 Local outlining and standard print preparation are available directly in the workspace. Cloud AI generation requires an account and uses credits. The workspace shows the applicable credit details. According to the product website, local outlining processes the reference in your browser. When you use a cloud AI image feature, the reference is uploaded for processing and the site says uploaded images are deleted within 24 hours.
